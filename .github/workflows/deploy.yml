@@ -274,7 +274,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Build frontend image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: ./Dockerfile
